@@ -1,0 +1,41 @@
+body {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, footer {
+    background-color: rgb(158, 152, 119);
+    color: white;
+    padding: 10px;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: rgb(217, 254, 197);
+}
+
+.container {
+    display: flex;
+    min-height: 600px;
+}
+
+main {
+    background-color: rgb(239, 250, 182);
+    padding: 20px;
+    flex: 3;
+}
+aside {
+    padding: 20px;
+    flex: 1;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+}
